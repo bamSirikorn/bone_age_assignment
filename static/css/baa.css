@@ -1,0 +1,46 @@
+/* เพิ่มเอฟเฟกต์ลอยขึ้นเมื่อชี้เมาส์ที่ภาพและชื่อผู้จัดทำ */
+.author-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink);
+  transition: transform 0.25s ease, color 0.25s ease;
+  cursor: pointer;
+}
+.author-card img {
+  width: 76px;
+  height: 76px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #ffffff;
+  box-shadow: 0 6px 16px rgba(18, 52, 102, 0.18);
+  background: #e2e8f0;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.author-card:hover {
+  transform: translateY(-6px);
+  color: var(--blue);
+}
+.author-card:hover img {
+  transform: scale(1.06);
+  box-shadow: 0 12px 24px rgba(18, 52, 102, 0.28);
+  border-color: var(--teal);
+}
+
+/* เพิ่มเอฟเฟกต์ลอยขึ้นเมื่อชี้เมาส์ที่การ์ดเมนูที่อยู่ของรูปเล่ม / โค้ด / โปสเตอร์ */
+.resource {
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 14px;
+  padding: 22px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 8px 20px rgba(18, 52, 102, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.resource:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(18, 52, 102, 0.15);
+  border-color: var(--blue);
+}
